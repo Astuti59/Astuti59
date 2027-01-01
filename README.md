@@ -1,16 +1,33 @@
 ## Hi there 👋
 
-<!--
-**Astuti59/Astuti59** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+* 🎓 Currently pursuing my B.Tech at Pranveer Singh Institute of Technology
+* 💻 Interested in programming, problem-solving, and software development
+* 🌱 Learning technologies related to web development, C++, Java, and Git/GitHub
+* 🚀 Goal is to build useful projects and improve my technical skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+### Languages
+* C++
+* Java
+* Python
+* JavaScript
+* HTML
+* CSS
+
+### Tools & Technologies
+* Git & GitHub
+* VS Code
+* MySQL
+* Linux / Terminal
+* Problem Solving / DSA
+
+## Current Focus
+
+* Strengthening my Data Structures and Algorithms skills
+* Learning full-stack web development
+* Building beginner-friendly projects
+* Exploring coding challenges and open-source contributions
+
