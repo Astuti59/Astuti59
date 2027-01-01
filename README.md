@@ -10,12 +10,12 @@
 ## Skills
 
 ### Languages
-* C++
 * Java
-* Python
-* JavaScript
+* C++
 * HTML
 * CSS
+* Javascript
+* Python
 
 ### Tools & Technologies
 * Git & GitHub
